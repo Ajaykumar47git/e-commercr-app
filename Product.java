@@ -1,8 +1,8 @@
 package com.stschool.ecommerce.model;
 
 public class Product {
-    private int id;
-    private String name;
+   // private int id;
+    p//rivate String name;
     private int maxRetailPrice;
     private byte discountPercentage;
     private boolean isAvailable;
